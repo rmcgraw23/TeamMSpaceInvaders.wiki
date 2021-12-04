@@ -16,5 +16,19 @@ Ryan McGraw -
 
 
 Kenneth Mitchell - 
+- Refactored out a PlayerShipManager & EnemyShipManager.
+- Added a static Collision Detector class to check for collision between GameObjects.
+- Added sound effects.
+- Created an EnemyShip factory.
+- Added functionality for the player to shoot while moving.
+- Added 3 levels to the game.
+- Updated the Canvas size.
+- Created the BonusShip sprite.
+- Updated the enemy ship movement patterns for levels 2 & 3.
+- Added a start screen to the game.
+- Added shields to the game.
+- Added functionality for the Level 4 & Bonus ships to be able to shoot at the player.
+- Wow factor.
 
 Wow Factor: 
+- Added functionality for the player ship to be able to move half way up the game board and back down. 
